@@ -1,0 +1,151 @@
+/* Clerk UI - shadcn Theme Integration */
+
+:root {
+  /* shadcn color variables mapped to CSS custom properties for Clerk */
+  --clerk-colorPrimary: hsl(0 0% 89.8%);
+  --clerk-colorText: hsl(0 0% 89.8%);
+  --clerk-colorTextSecondary: hsl(0 0% 63.9%);
+  --clerk-colorBackground: hsl(0 0% 3.9%);
+  --clerk-colorCardBg: hsl(0 0% 10.2%);
+  --clerk-colorInputBackground: hsl(0 0% 10.2%);
+  --clerk-colorInputText: hsl(0 0% 89.8%);
+  --clerk-colorWarning: hsl(38.7 92.1% 50.2%);
+  --clerk-colorSuccess: hsl(142.3 70.6% 45.3%);
+  --clerk-colorDanger: hsl(0 84.2% 60.2%);
+  --clerk-colorShades1: hsl(0 0% 11%);
+  --clerk-colorShades2: hsl(0 0% 13%);
+  --clerk-colorBorder: hsl(0 0% 14.9%);
+}
+
+/* Clerk Card Styling */
+.cl-card,
+.cl-rootBox {
+  background-color: var(--clerk-colorCardBg) !important;
+  border: 1px solid var(--clerk-colorBorder) !important;
+  border-radius: 0.5rem !important;
+}
+
+/* Clerk Text Colors */
+.cl-body,
+.cl-headerTitle,
+.cl-headerSubtitle {
+  color: var(--clerk-colorText) !important;
+}
+
+.cl-formFieldLabel,
+.cl-legal {
+  color: var(--clerk-colorText) !important;
+}
+
+.cl-formFieldHintText {
+  color: var(--clerk-colorTextSecondary) !important;
+}
+
+/* Input Fields */
+.cl-input,
+.cl-formFieldInput {
+  background-color: var(--clerk-colorInputBackground) !important;
+  color: var(--clerk-colorInputText) !important;
+  border: 1px solid var(--clerk-colorBorder) !important;
+  border-radius: 0.375rem !important;
+}
+
+.cl-input:focus,
+.cl-formFieldInput:focus {
+  border-color: var(--clerk-colorPrimary) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(229, 229, 229, 0.1) !important;
+}
+
+/* Primary Button */
+.cl-button,
+.cl-buttonPrimary {
+  background-color: var(--clerk-colorPrimary) !important;
+  color: var(--clerk-colorBackground) !important;
+  border-radius: 0.375rem !important;
+  font-weight: 500 !important;
+}
+
+.cl-button:hover,
+.cl-buttonPrimary:hover {
+  background-color: hsl(0 0% 79.8%) !important;
+}
+
+/* Secondary Button */
+.cl-buttonSecondary {
+  background-color: transparent !important;
+  color: var(--clerk-colorPrimary) !important;
+  border: 1px solid var(--clerk-colorBorder) !important;
+  border-radius: 0.375rem !important;
+}
+
+.cl-buttonSecondary:hover {
+  background-color: var(--clerk-colorShades1) !important;
+}
+
+/* Divider */
+.cl-dividerRow {
+  background-color: var(--clerk-colorBorder) !important;
+}
+
+.cl-dividerText {
+  color: var(--clerk-colorTextSecondary) !important;
+}
+
+/* Links */
+.cl-footerActionLink,
+.cl-link {
+  color: var(--clerk-colorPrimary) !important;
+}
+
+.cl-footerActionLink:hover,
+.cl-link:hover {
+  color: hsl(0 0% 79.8%) !important;
+}
+
+/* Error Message */
+.cl-formFieldErrorText {
+  color: var(--clerk-colorDanger) !important;
+}
+
+/* Success Message */
+.cl-successMessage,
+.cl-badge {
+  background-color: var(--clerk-colorSuccess) !important;
+  color: white !important;
+}
+
+/* Loading / Spinner */
+.cl-spinner {
+  color: var(--clerk-colorPrimary) !important;
+}
+
+/* Modal Backdrop */
+.cl-modal {
+  background-color: var(--clerk-colorBackground) !important;
+}
+
+.cl-modalBackdrop {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Tabs */
+.cl-tabs__tabButton {
+  color: var(--clerk-colorTextSecondary) !important;
+  border-bottom: 2px solid transparent !important;
+}
+
+.cl-tabs__tabButton[aria-selected="true"] {
+  color: var(--clerk-colorPrimary) !important;
+  border-bottom-color: var(--clerk-colorPrimary) !important;
+}
+
+/* Checkbox */
+.cl-checkbox {
+  border-color: var(--clerk-colorBorder) !important;
+}
+
+.cl-checkbox:checked {
+  background-color: var(--clerk-colorPrimary) !important;
+  border-color: var(--clerk-colorPrimary) !important;
+}

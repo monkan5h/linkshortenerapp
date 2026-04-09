@@ -1,3 +1,7 @@
+---
+description: Read this before creating or modifying UI components in the project.
+---
+
 # UI Components - shadcn/ui Guidelines
 
 This document provides guidelines for building the user interface using shadcn/ui components in the Link Shortener App.
@@ -5,6 +9,15 @@ This document provides guidelines for building the user interface using shadcn/u
 ## Overview
 
 **shadcn/ui** is the exclusive component library for this application. All UI elements must be built using shadcn/ui components. No custom UI components should be created.
+
+### Font Standard
+
+**Geist** is the standard font family for this application. The project uses:
+
+- **Geist Sans** (`--font-geist-sans`) - Primary UI font
+- **Geist Mono** (`--font-geist-mono`) - Code and monospace content
+
+Both fonts are loaded via Next.js Google Fonts integration and automatically applied globally. No additional font configuration is needed in components.
 
 ## Core Requirements
 
@@ -30,9 +43,9 @@ This automatically generates the component in `components/ui/` with proper TypeS
 All shadcn/ui components are imported from the local `components/ui/` directory:
 
 ```typescript
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Card, CardHeader, CardContent } from '@/components/ui/card';
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Card, CardHeader, CardContent } from "@/components/ui/card";
 ```
 
 Do NOT import directly from npm packages like `@radix-ui/*` or similar. Always use the generated local components.
@@ -165,8 +178,8 @@ Most shadcn/ui components support variants for different styles (e.g., `Button` 
 All shadcn/ui components are fully typed. Import prop types when needed:
 
 ```typescript
-import { Button } from '@/components/ui/button';
-import type { ButtonProps } from '@/components/ui/button';
+import { Button } from "@/components/ui/button";
+import type { ButtonProps } from "@/components/ui/button";
 
 interface MyComponentProps extends ButtonProps {
   customProp?: string;
@@ -203,4 +216,3 @@ Never create a custom component if a shadcn/ui equivalent exists.
 - ❌ Importing components from external UI libraries (except shadcn/ui)
 - ❌ Using unstyled HTML elements for complex UI (wrap them with shadcn components)
 - ❌ Modifying generated component source files in `components/ui/` (regenerate if needed)
-

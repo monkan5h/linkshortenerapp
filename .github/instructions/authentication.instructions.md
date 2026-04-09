@@ -1,3 +1,7 @@
+---
+description: Read this before implementing or modifying authentication in the project.
+---
+
 # Authentication - Clerk Implementation
 
 This document provides guidelines for implementing authentication in the Link Shortener App using Clerk as the sole authentication provider.
